@@ -22,6 +22,8 @@ This is an (incomplete) list of free and open source MPD clients.
 [ncmpcpp](http://rybczak.net/ncmpcpp/) - A curses client
 written in C++ tailored after ncmpc.
 
+[Grouping-Client](https://github.com/Anakor484/grouping-client) A ncmpcpp fork with full grouping capabilities.
+
 [nncmpp](https://git.janouch.name/p/nncmpp) - A hybrid curses/X11/AppKit client inspired by Sonata.
 
 [rmpc](https://mierak.github.io/rmpc/) - A configurable and feature rich terminal client with album art and visualizer display.
