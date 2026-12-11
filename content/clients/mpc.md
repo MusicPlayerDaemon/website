@@ -1,6 +1,6 @@
 ---
 title: mpc
-version: "0.35"
+version: "0.36"
 ---
 
 A minimalist command line interface to MPD.
