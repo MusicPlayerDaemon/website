@@ -1,6 +1,6 @@
 ---
 title: libmpdclient
-version: "2.27"
+version: "2.28"
 ---
 
 A stable, documented, asynchronous API library for interfacing MPD in
