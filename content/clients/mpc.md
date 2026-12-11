@@ -17,6 +17,10 @@ A minimalist command line interface to MPD.
 - [All versions](/download/mpc/)
 - [git repository](https://github.com/MusicPlayerDaemon/mpc)
 
+## Binaries
+
+- [mpc.exe for Windows x64](https://github.com/MusicPlayerDaemon/mpc/releases/download/v<%=version%>/mpc.exe)
+
 ## Support
 
 - [Documentation](/doc/mpc/html/)
