@@ -1,6 +1,6 @@
 ---
 title: ncmpc
-version: "0.55"
+version: "0.56"
 ---
 
 ncmpc is a fully-featured MPD client which runs in a terminal (using
