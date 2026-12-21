@@ -4,7 +4,6 @@
 }
 
 body {
-  background: white;
   font-family: Georgia, Palatino, Times, 'Times New Roman', sans-serif;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(15em, 100%), max-content));
@@ -87,7 +86,7 @@ a:hover {
 
   font-size: 13px;
 
-  color: #333;
+  color: light-dark(#333, #ccc);
 
   letter-spacing: 1px;
 
@@ -111,7 +110,7 @@ a:hover {
 }
 
 #sidebar a:link, #sidebar a:visited {
-  color: blue;
+  color: light-dark(blue, #8ab4ff);
 }
 
 #sidebar a:hover {
