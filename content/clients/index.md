@@ -19,9 +19,6 @@ This is an (incomplete) list of free and open source MPD clients.
 [ncmpc](ncmpc/) - A fully-featured MPD client which runs in a terminal
 (using ncurses, written in C++).
 
-[ncmpcpp](http://rybczak.net/ncmpcpp/) - A curses client
-written in C++ tailored after ncmpc.
-
 [nncmpp](https://git.janouch.name/p/nncmpp) - A hybrid curses/X11/AppKit client inspired by Sonata.
 
 [rmpc](https://mierak.github.io/rmpc/) - A configurable and feature rich terminal client with album art and visualizer display.
@@ -119,6 +116,9 @@ written in C++ tailored after ncmpc.
 ## Unmaintained Clients
 
 [ario](http://ario-player.sourceforge.net/) - Another GTK based client.
+
+[ncmpcpp](http://rybczak.net/ncmpcpp/) - A curses client
+written in C++ tailored after ncmpc.
 
 [QMPDClient](https://gitlab.com/Voker57/qmpdclient) - Qt4 based MPD client, originally developed by Håvard Tautra Knutsen. Set of patches developed by community was then called "QMPDClient-ne". Now it became mainline
 
