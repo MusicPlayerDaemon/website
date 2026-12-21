@@ -16,7 +16,7 @@ head_title: Download the Music Player Daemon
 - [git repository](https://github.com/MusicPlayerDaemon/MPD)
 
 Release tarballs and git tags are signed with
-[GPG key `C6DB4512`](http://pgp.mit.edu:11371/pks/lookup?op=get&search=0x236E8A58C6DB4512).
+[GPG key `C6DB4512`](https://keys.openpgp.org/search?q=0392335A78083894A4301C43236E8A58C6DB4512).
 
 ## Binaries
 
